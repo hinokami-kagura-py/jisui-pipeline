@@ -1,0 +1,10 @@
+# スキャン PDF・OCR 結果・書籍の本文は、著作物なのでリポジトリに入れない
+output/
+*.pdf
+*_figures/
+*_pagenumbers*.json
+*_missing_pages.md
+# Python
+__pycache__/
+*.pyc
+.venv/

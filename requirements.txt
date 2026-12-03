@@ -1,0 +1,6 @@
+# 抜けページ検査・並べ替え（scan-pagecheck）に必要なもの
+pypdfium2
+Pillow
+numpy
+# OCR（GPU 推奨。CUDA 版の torch を別途入れる）
+yomitoku
